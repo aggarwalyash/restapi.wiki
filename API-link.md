@@ -8,5 +8,5 @@ To register an user account.
 List all the users in the database.
 
 `http://127.0.0.1:8000/api/v1/user/info/user_id/`  --> ### GET + Update request
-## Note: Here you need to replace user_id with the id of the user which you can get by list all users with the previous link.
 Get the user profile info and can also update the details like gender.
+### Note: Here you need to replace user_id with the id of the user which you can get by list all users with the previous link.
